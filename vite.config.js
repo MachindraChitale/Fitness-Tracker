@@ -1,10 +1,7 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
-const isProd = process.env.NODE_ENV === 'production'
-
-// base must match homepage repo path on GitHub Pages
 export default defineConfig({
   plugins: [react()],
-  base: isProd ? '/Dummy/' : '/'
-})
+  base: "/Fitness-Pro/", // very important for GitHub Pages
+});
